@@ -1,0 +1,19 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="150dp"
+    android:viewportWidth="200"
+    android:viewportHeight="150">
+    <!-- Simbol A (Sidik Jari) -->
+    <path
+        android:fillColor="#103E61"
+        android:pathData="M60,30 L30,120 L50,120 L55,100 L85,100 L90,120 L110,120 L80,30 Z M70,55 L80,85 L60,85 Z" />
+    <path
+        android:strokeColor="#103E61"
+        android:strokeWidth="2"
+        android:pathData="M45,110 Q70,105 95,110 M48,100 Q70,95 92,100 M52,90 Q70,85 88,90 M55,80 Q70,75 85,80 M58,70 Q70,65 82,70 M62,60 Q70,55 78,60" />
+    
+    <!-- Simbol T -->
+    <path
+        android:fillColor="#103E61"
+        android:pathData="M110,30 L180,30 L180,50 L155,50 L155,120 L135,120 L135,50 L110,50 Z" />
+</vector>

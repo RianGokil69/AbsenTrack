@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">AbsenTrack</string>
+    <string name="logo_description">AbsenTrack Logo</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="login">Masuk</string>
+</resources>
